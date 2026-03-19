@@ -1,0 +1,33 @@
+{
+  "device": "NVIDIA GB10",
+  "N": 512,
+  "ground_truth": -31.88903045654297,
+  "creature": {
+    "method": "creature_rdpa",
+    "N": 512,
+    "matrix_bytes": 1048576,
+    "iterations": 100,
+    "converged": false,
+    "eigenvalue": -0.9977620840072632,
+    "residual": 0.00011456012725830078,
+    "total_life_us": 11513.288,
+    "median_iteration_us": 114.432,
+    "median_migration_round_trip_us": 109.696,
+    "median_cpu_phase_us": 4.576,
+    "p5_migration_us": 109.44,
+    "p95_migration_us": 109.968,
+    "min_migration_us": 109.391,
+    "max_migration_us": 110.272
+  },
+  "traditional": {
+    "method": "traditional_launch",
+    "N": 512,
+    "matrix_bytes": 1048576,
+    "iterations": 100,
+    "converged": false,
+    "eigenvalue": -0.9977623224258423,
+    "residual": 0.00011491775512695312,
+    "total_life_us": 212942.21,
+    "median_iteration_us": 89.44
+  }
+}

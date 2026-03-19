@@ -1,0 +1,313 @@
+{
+  "device": "NVIDIA GB10",
+  "memory_gb": 128.5,
+  "pytorch": "2.11.0a0+gite4d44e9",
+  "cuda": "13.0",
+  "mode": "unified",
+  "benchmarks": [
+    {
+      "test": "kernel_launch",
+      "median_us": 69.84,
+      "p5_us": 6.88,
+      "p95_us": 72.272
+    },
+    {
+      "test": "item_latency",
+      "median_us": 69.296,
+      "p5_us": 29.744,
+      "p95_us": 108.8
+    },
+    {
+      "test": "gpu_produce_consume_4KB",
+      "elements": 1024,
+      "bytes": 4096,
+      "median_us": 70.944,
+      "p5_us": 66.192,
+      "p95_us": 80.448,
+      "effective_bw_gbps": 0.17
+    },
+    {
+      "test": "gpu_produce_consume_64KB",
+      "elements": 16384,
+      "bytes": 65536,
+      "median_us": 69.84,
+      "p5_us": 12.512,
+      "p95_us": 72.384,
+      "effective_bw_gbps": 2.82
+    },
+    {
+      "test": "gpu_produce_consume_256KB",
+      "elements": 65536,
+      "bytes": 262144,
+      "median_us": 70.784,
+      "p5_us": 69.184,
+      "p95_us": 72.88,
+      "effective_bw_gbps": 11.11
+    },
+    {
+      "test": "gpu_produce_consume_1MB",
+      "elements": 262144,
+      "bytes": 1048576,
+      "median_us": 70.32,
+      "p5_us": 68.96,
+      "p95_us": 72.08,
+      "effective_bw_gbps": 44.73
+    },
+    {
+      "test": "gpu_produce_consume_4MB",
+      "elements": 1048576,
+      "bytes": 4194304,
+      "median_us": 87.616,
+      "p5_us": 60.56,
+      "p95_us": 90.288,
+      "effective_bw_gbps": 143.61
+    },
+    {
+      "test": "gpu_produce_consume_16MB",
+      "elements": 4194304,
+      "bytes": 16777216,
+      "median_us": 321.968,
+      "p5_us": 305.456,
+      "p95_us": 379.104,
+      "effective_bw_gbps": 156.33
+    },
+    {
+      "test": "gpu_produce_consume_32MB",
+      "elements": 8388608,
+      "bytes": 33554432,
+      "median_us": 836.432,
+      "p5_us": 747.2,
+      "p95_us": 992.736,
+      "effective_bw_gbps": 120.35
+    },
+    {
+      "test": "gpu_produce_consume_64MB",
+      "elements": 16777216,
+      "bytes": 67108864,
+      "median_us": 1752.848,
+      "p5_us": 1607.44,
+      "p95_us": 1865.216,
+      "effective_bw_gbps": 114.86
+    },
+    {
+      "test": "gpu_produce_consume_256MB",
+      "elements": 67108864,
+      "bytes": 268435456,
+      "median_us": 6823.104,
+      "p5_us": 6280.896,
+      "p95_us": 7084.384,
+      "effective_bw_gbps": 118.03
+    },
+    {
+      "test": "gpu_produce_consume_1GB",
+      "elements": 268435456,
+      "bytes": 1073741824,
+      "median_us": 25020.241,
+      "p5_us": 24604.593,
+      "p95_us": 26023.985,
+      "effective_bw_gbps": 128.74
+    },
+    {
+      "test": "explicit_copy_4KB",
+      "elements": 1024,
+      "bytes": 4096,
+      "median_us": 63.968,
+      "p5_us": 62.768,
+      "p95_us": 66.88,
+      "bandwidth_gbps": 0.06
+    },
+    {
+      "test": "explicit_copy_64KB",
+      "elements": 16384,
+      "bytes": 65536,
+      "median_us": 62.688,
+      "p5_us": 61.408,
+      "p95_us": 64.688,
+      "bandwidth_gbps": 1.05
+    },
+    {
+      "test": "explicit_copy_256KB",
+      "elements": 65536,
+      "bytes": 262144,
+      "median_us": 103.232,
+      "p5_us": 101.248,
+      "p95_us": 120.032,
+      "bandwidth_gbps": 2.54
+    },
+    {
+      "test": "explicit_copy_1MB",
+      "elements": 262144,
+      "bytes": 1048576,
+      "median_us": 57.552,
+      "p5_us": 56.144,
+      "p95_us": 60.112,
+      "bandwidth_gbps": 18.22
+    },
+    {
+      "test": "explicit_copy_4MB",
+      "elements": 1048576,
+      "bytes": 4194304,
+      "median_us": 108.288,
+      "p5_us": 107.776,
+      "p95_us": 110.912,
+      "bandwidth_gbps": 38.73
+    },
+    {
+      "test": "explicit_copy_16MB",
+      "elements": 4194304,
+      "bytes": 16777216,
+      "median_us": 674.896,
+      "p5_us": 324.112,
+      "p95_us": 887.504,
+      "bandwidth_gbps": 24.86
+    },
+    {
+      "test": "explicit_copy_32MB",
+      "elements": 8388608,
+      "bytes": 33554432,
+      "median_us": 974.752,
+      "p5_us": 803.936,
+      "p95_us": 1461.936,
+      "bandwidth_gbps": 34.42
+    },
+    {
+      "test": "explicit_copy_64MB",
+      "elements": 16777216,
+      "bytes": 67108864,
+      "median_us": 1873.424,
+      "p5_us": 1230.064,
+      "p95_us": 2089.488,
+      "bandwidth_gbps": 35.82
+    },
+    {
+      "test": "explicit_copy_256MB",
+      "elements": 67108864,
+      "bytes": 268435456,
+      "median_us": 5495.392,
+      "p5_us": 4807.136,
+      "p95_us": 6137.648,
+      "bandwidth_gbps": 48.85
+    },
+    {
+      "test": "explicit_copy_1GB",
+      "elements": 268435456,
+      "bytes": 1073741824,
+      "median_us": 19025.2,
+      "p5_us": 18625.649,
+      "p95_us": 19660.401,
+      "bandwidth_gbps": 56.44
+    },
+    {
+      "test": "alternating_access_4KB",
+      "elements": 1024,
+      "bytes": 4096,
+      "median_us": 139.392,
+      "p5_us": 131.024,
+      "p95_us": 144.48
+    },
+    {
+      "test": "alternating_access_64KB",
+      "elements": 16384,
+      "bytes": 65536,
+      "median_us": 134.256,
+      "p5_us": 130.352,
+      "p95_us": 143.68
+    },
+    {
+      "test": "alternating_access_256KB",
+      "elements": 65536,
+      "bytes": 262144,
+      "median_us": 87.68,
+      "p5_us": 77.648,
+      "p95_us": 189.168
+    },
+    {
+      "test": "alternating_access_1MB",
+      "elements": 262144,
+      "bytes": 1048576,
+      "median_us": 192.224,
+      "p5_us": 190.16,
+      "p95_us": 194.24
+    },
+    {
+      "test": "alternating_access_4MB",
+      "elements": 1048576,
+      "bytes": 4194304,
+      "median_us": 190.608,
+      "p5_us": 124.736,
+      "p95_us": 245.536
+    },
+    {
+      "test": "alternating_access_16MB",
+      "elements": 4194304,
+      "bytes": 16777216,
+      "median_us": 279.136,
+      "p5_us": 275.712,
+      "p95_us": 281.712
+    },
+    {
+      "test": "alternating_access_32MB",
+      "elements": 8388608,
+      "bytes": 33554432,
+      "median_us": 572.816,
+      "p5_us": 567.52,
+      "p95_us": 702.464
+    },
+    {
+      "test": "alternating_access_64MB",
+      "elements": 16777216,
+      "bytes": 67108864,
+      "median_us": 1065.68,
+      "p5_us": 1061.024,
+      "p95_us": 1112.128
+    },
+    {
+      "test": "hungarian_hybrid_64x64",
+      "matrix_size": 64,
+      "matrix_bytes": 16384,
+      "median_us": 86.256,
+      "p5_us": 77.616,
+      "p95_us": 323.536
+    },
+    {
+      "test": "hungarian_hybrid_128x128",
+      "matrix_size": 128,
+      "matrix_bytes": 65536,
+      "median_us": 87.696,
+      "p5_us": 83.04,
+      "p95_us": 200.784
+    },
+    {
+      "test": "hungarian_hybrid_256x256",
+      "matrix_size": 256,
+      "matrix_bytes": 262144,
+      "median_us": 88.176,
+      "p5_us": 81.168,
+      "p95_us": 100.16
+    },
+    {
+      "test": "hungarian_hybrid_512x512",
+      "matrix_size": 512,
+      "matrix_bytes": 1048576,
+      "median_us": 140.416,
+      "p5_us": 135.2,
+      "p95_us": 379.088
+    },
+    {
+      "test": "hungarian_hybrid_1024x1024",
+      "matrix_size": 1024,
+      "matrix_bytes": 4194304,
+      "median_us": 297.04,
+      "p5_us": 228.88,
+      "p95_us": 310.432
+    },
+    {
+      "test": "hungarian_hybrid_2048x2048",
+      "matrix_size": 2048,
+      "matrix_bytes": 16777216,
+      "median_us": 884.192,
+      "p5_us": 807.744,
+      "p95_us": 1069.424
+    }
+  ]
+}
